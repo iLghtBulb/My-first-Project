@@ -2,9 +2,19 @@
 
 Zahlen = {3,7,12,4,9,15}
 Ergebnis = 0
+GrößerAlsFünf = 0
+Durchschnitt = Ergebnis/GrößerAlsFünf
+KleineZahlen = 0
 
 for x in Zahlen:
     if x > 5:
+        GrößerAlsFünf += 1
         Ergebnis += x
 
-print(Ergebnis)
+    else:
+        KleineZahlen += 1
+
+print("Ergebnis:" Ergebnis 
+      "GrößerAlsFünf:" GrößerAlsFünf 
+      "Durchschnitt:" Durchschnitt 
+      "KleineZahlen:" KleineZahlen)
