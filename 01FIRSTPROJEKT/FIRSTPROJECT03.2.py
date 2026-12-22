@@ -1,9 +1,8 @@
 "My own AI agent. It is programmed with the help of Open AI´s GPT-6.3 model."
 
-Zahlen = {3,7,12,4,9,15}
+Zahlen = [3,7,12,4,9,15]
 Ergebnis = 0
 GrößerAlsFünf = 0
-Durchschnitt = Ergebnis/GrößerAlsFünf
 KleineZahlen = 0
 
 for x in Zahlen:
@@ -14,7 +13,9 @@ for x in Zahlen:
     else:
         KleineZahlen += 1
 
-print("Ergebnis:" Ergebnis 
-      "GrößerAlsFünf:" GrößerAlsFünf 
-      "Durchschnitt:" Durchschnitt 
-      "KleineZahlen:" KleineZahlen)
+Durchschnitt = Ergebnis/GrößerAlsFünf
+
+print("Ergebnis:", Ergebnis, 
+      "GrößerAlsFünf:", GrößerAlsFünf, 
+      "Durchschnitt:", Durchschnitt, 
+      "KleineZahlen:", KleineZahlen)
