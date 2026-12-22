@@ -52,3 +52,4 @@ while Vorhersage != Zielwert:
         Ergebnis = EingabeA * GewichtA
 
 print("Gewicht:", GewichtA)
+

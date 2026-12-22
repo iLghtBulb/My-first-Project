@@ -1,4 +1,4 @@
-"My own AI agent. It is programmed with the help of Open AI´s GPT-6 model."
+"My own AI agent. It is programmed with the help of Open AI´s GPT-6.3 model."
 
 #Anforderungen:
 #1. Zwei Eingaben mit jeweils einem Gewicht.
