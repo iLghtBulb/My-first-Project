@@ -17,3 +17,38 @@ while Ergebnis >= 10:
     Ergebnis = EingabeA * GewichtA
 
 print("Endgültiges Gewicht:", GewichtA)
+
+
+EingabeA = 5
+GewichtA = 3
+Vorhersage = 0
+Zielwert = 0
+Ergebnis = EingabeA * GewichtA
+
+if Ergebnis >= 10:
+    Vorhersage = 1
+
+else:
+    Vorhersage = 0
+
+print("Vorhersage:", Vorhersage)
+
+
+while Vorhersage != Zielwert:
+
+    if Ergebnis >= 10:
+       Vorhersage = 1
+
+    else:
+       Vorhersage = 0
+
+
+    if Vorhersage == 1 and Zielwert == 0:
+       GewichtA -= 0.5
+       Ergebnis = EingabeA * GewichtA
+
+    elif Vorhersage == 0 and Zielwert == 1:
+        GewichtA += 0.5
+        Ergebnis = EingabeA * GewichtA
+
+print("Gewicht:", GewichtA)
