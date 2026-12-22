@@ -16,7 +16,7 @@ for x in Zahlen:
 if GrößerAlsFünf > 0:
     Durchschnitt = Ergebnis/GrößerAlsFünf
 
-    print("GrößerAlsFünf:", GrößerAlsFünf
+    print("GrößerAlsFünf:", GrößerAlsFünf,
           "Durchschnitt:", Durchschnitt)
 
 else: 
